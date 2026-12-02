@@ -1,0 +1,25 @@
+{
+  "tickSeconds": 3,
+  "tradeSizeQuote": 150,
+  "enterThreshold": 0.15,
+  "targetPools": [
+    "A",
+    "B"
+  ],
+  "weights": {
+    "momentum": 0.45,
+    "deviation": 0.35,
+    "spread": 0.2
+  },
+  "riskAppetite": "balanced",
+  "risk": {
+    "maxTradePct": 0.1,
+    "maxPositionPct": 0.4,
+    "stopLossPct": 0.05,
+    "takeProfitPct": 0.12,
+    "dailyLossCapPct": 0.08,
+    "cooldownSeconds": 12,
+    "maxSlippageBps": 100
+  },
+  "paused": false
+}

@@ -1,0 +1,29 @@
+{
+  "name": "hsk-horizon-trader",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "compile": "node scripts/compile.js",
+    "test": "node --test test/*.test.js",
+    "deploy": "node src/deploy.js",
+    "agent": "node src/agent.js",
+    "mover": "node src/mover.js",
+    "cli": "node src/cli.js",
+    "run-local": "bash scripts/run-local.sh"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "ethers": "^6.17.0",
+    "solc": "^0.8.26"
+  },
+  "private": true,
+  "devDependencies": {
+    "ganache": "^7.9.2"
+  }
+}
