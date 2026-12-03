@@ -105,6 +105,17 @@ RPC_URL=https://testnet.hsk.xyz node src/mover.js --swaps 16 --interval 30 &
 RPC_URL=https://testnet.hsk.xyz node src/agent.js
 ```
 
+> **DEPLOYED ON HSK TESTNET (3 Dec 2026):** chain 133, explorer
+> https://testnet-explorer.hskchain.net — base token
+> `0x9B0dC59A3c972a6Cf96823C0f2A0143c470fA79D`, quote token
+> `0x4e7E1dE13BF5121dD416067598Cf9A7c81E6076b`, TwinPool A
+> `0xb9671EC6424630ECceA9Dc5E9241955cF1836575`, TwinPool B
+> `0x08dc25956629326c3324FC5BC26F102253E4B31b`, TwapOracle
+> `0xc08FCDc452A1cCa4Ee803511bBCe6FBd9f8FE4Ea` (see `deployments.json`).
+> The agent then traded live against mover-driven prices: BUY_BASE on
+> pool A, tx `0x8a864bc36dd2b11349002efd5d795337a153616389ea0c22f14bc1b8de552fa3`
+> and `0xff050602a38bba4abafe3e25c7ba763aa7444bc18632b8905b2029d065d34912`.
+>
 > **Status note (1 Dec 2026):** the full pipeline is verified end-to-end —
 > deploy, seeded pools, scripted market, autonomous agent, conversational
 > CLI — on a local chain running the identical code and chain id 133 (see
